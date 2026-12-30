@@ -3,8 +3,6 @@
 Translate Node.js error messages into Spanish, French, Brazilian Portuguese, Russian and Chinese.
 
 [![npm version](https://img.shields.io/npm/v/node-error-i18n?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/node-error-i18n)
-[![npm downloads](https://img.shields.io/npm/dm/node-error-i18n?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/node-error-i18n)
-[![CI](https://img.shields.io/github/actions/workflow/status/dereqk/node-error-i18n/ci.yml?style=flat-square&logo=github&label=CI)](https://github.com/dereqk/node-error-i18n/actions/workflows/ci.yml)
 [![license](https://img.shields.io/npm/l/node-error-i18n?style=flat-square&color=2ea44f)](https://github.com/dereqk/node-error-i18n/blob/main/LICENSE)
 [![node](https://img.shields.io/node/v/node-error-i18n?style=flat-square&logo=node.js&logoColor=white)](https://github.com/dereqk/node-error-i18n/blob/main/package.json)
 

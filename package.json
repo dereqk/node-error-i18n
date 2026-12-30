@@ -1,6 +1,6 @@
 {
   "name": "node-error-i18n",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Translate Node.js error messages into Spanish, French, Brazilian Portuguese, Russian and Chinese. Works with thrown errors or raw messages; includes a CLI.",
   "keywords": [
     "node",
