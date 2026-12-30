@@ -1,0 +1,74 @@
+{
+  "name": "node-error-i18n",
+  "version": "0.1.2",
+  "description": "Translate Node.js error messages into Spanish, French, Brazilian Portuguese, Russian and Chinese. Works with thrown errors or raw messages; includes a CLI.",
+  "keywords": [
+    "node",
+    "nodejs",
+    "error",
+    "errors",
+    "i18n",
+    "l10n",
+    "translation",
+    "translate",
+    "localization",
+    "locale",
+    "spanish",
+    "french",
+    "portuguese",
+    "russian",
+    "chinese",
+    "multilanguage"
+  ],
+  "license": "MIT",
+  "author": "dereqk (https://github.com/dereqk)",
+  "homepage": "https://github.com/dereqk/node-error-i18n#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dereqk/node-error-i18n.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dereqk/node-error-i18n/issues"
+  },
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      },
+      "default": "./dist/esm/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "node-error-i18n": "./dist/esm/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build": "npm run clean && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && node scripts/fix-dist.mjs",
+    "typecheck": "tsc -p tsconfig.esm.json --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.1.2"
+  }
+}

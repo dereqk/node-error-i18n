@@ -1,0 +1,242 @@
+import type { TranslationTable } from '../types.ts';
+
+export const fr: TranslationTable = {
+  // --- system / posix ---
+  EACCES: 'EACCES: permission refusée',
+  ENOENT: 'ENOENT: aucun fichier ou dossier de ce type',
+  EEXIST: 'EEXIST: le fichier existe déjà',
+  EISDIR: 'EISDIR: opération illégale sur un dossier',
+  ENOTDIR: "ENOTDIR: n'est pas un dossier",
+  ENOTEMPTY: "ENOTEMPTY: le dossier n'est pas vide",
+  EPERM: 'EPERM: opération non permise',
+  EBUSY: 'EBUSY: ressource occupée ou verrouillée',
+  EROFS: 'EROFS: système de fichiers en lecture seule',
+  ENOSPC: "ENOSPC: plus d'espace disponible sur l'appareil",
+  EMFILE: 'EMFILE: trop de fichiers ouverts',
+  ENFILE: 'ENFILE: débordement de la table des fichiers',
+  ENAMETOOLONG: 'ENAMETOOLONG: nom trop long',
+  ELOOP: 'ELOOP: trop de liens symboliques rencontrés',
+  EIO: "EIO: erreur d'E/S",
+  EBADF: 'EBADF: descripteur de fichier incorrect',
+  EINVAL: 'EINVAL: argument invalide',
+  EFBIG: 'EFBIG: fichier trop volumineux',
+  ENOMEM: 'ENOMEM: mémoire insuffisante',
+  EXDEV: 'EXDEV: lien entre appareils non autorisé',
+  EAGAIN: 'EAGAIN: ressource temporairement indisponible',
+  EINTR: 'EINTR: appel système interrompu',
+  EPIPE: 'EPIPE: tube rompu',
+  ENOEXEC: "ENOEXEC: erreur de format d'exécution",
+  ESPIPE: 'ESPIPE: recherche invalide',
+  ENODEV: 'ENODEV: aucun périphérique de ce type',
+  ENXIO: 'ENXIO: aucun périphérique ou adresse de ce type',
+  EFAULT: 'EFAULT: mauvaise adresse',
+  EMLINK: 'EMLINK: trop de liens',
+  E2BIG: "E2BIG: liste d'arguments trop longue",
+  EOVERFLOW: 'EOVERFLOW: valeur trop grande pour le type de données défini',
+  ENOSYS: 'ENOSYS: fonction non implémentée',
+  ENOTSOCK: "ENOTSOCK: opération de socket sur un élément qui n'est pas une socket",
+  ECONNREFUSED: 'connexion refusée (ECONNREFUSED)',
+  ECONNRESET: 'connexion réinitialisée par le pair (ECONNRESET)',
+  ECONNABORTED: 'connexion interrompue (ECONNABORTED)',
+  ETIMEDOUT: 'délai de connexion expiré (ETIMEDOUT)',
+  EHOSTUNREACH: 'hôte inaccessible (EHOSTUNREACH)',
+  ENETUNREACH: 'réseau inaccessible (ENETUNREACH)',
+  ENETDOWN: 'le réseau est hors service (ENETDOWN)',
+  EADDRINUSE: 'EADDRINUSE: adresse déjà utilisée',
+  EADDRNOTAVAIL: 'EADDRNOTAVAIL: adresse non disponible',
+  ENOTFOUND: "nom d'hôte introuvable (ENOTFOUND)",
+  ENOBUFS: "ENOBUFS: pas d'espace disponible dans le tampon",
+  EAI_AGAIN: 'échec temporaire de résolution de nom (EAI_AGAIN)',
+  EAI_FAIL: 'échec permanent de résolution de nom (EAI_FAIL)',
+  EISCONN: 'la socket est déjà connectée (EISCONN)',
+  ENOTCONN: "la socket n'est pas connectée (ENOTCONN)",
+  DEPTH_ZERO_SELF_SIGNED_CERT: 'certificat auto-signé',
+  SELF_SIGNED_CERT_IN_CHAIN: 'certificat auto-signé dans la chaîne de certificats',
+  UNABLE_TO_VERIFY_LEAF_SIGNATURE: 'impossible de vérifier le premier certificat',
+  CERT_HAS_EXPIRED: 'le certificat a expiré',
+  // --- runtime ---
+  JS_CANNOT_READ_PROPERTIES: "Impossible de lire les propriétés de {value} (lecture de '{property}')",
+  JS_CANNOT_SET_PROPERTIES: "Impossible de définir les propriétés de {value} (définition de '{property}')",
+  JS_NOT_A_FUNCTION: "{target} n'est pas une fonction",
+  JS_NOT_A_CONSTRUCTOR: "{target} n'est pas un constructeur",
+  JS_NOT_DEFINED: "{name} n'est pas défini",
+  JS_NOT_ITERABLE: "{value} n'est pas itérable",
+  JS_CANNOT_CONVERT_TO_OBJECT: 'Impossible de convertir undefined ou null en objet',
+  JS_CANNOT_DESTRUCTURE:
+    "Impossible de déstructurer la propriété '{property}' de '{target}' car elle vaut {value}.",
+  JS_CANNOT_USE_IN_OPERATOR:
+    "Impossible d'utiliser l'opérateur 'in' pour rechercher '{property}' dans {value}",
+  JS_PRIVATE_MEMBER:
+    "Impossible de lire le membre privé {member} d'un objet dont la classe ne l'a pas déclaré",
+  JS_ASSIGNMENT_TO_CONSTANT: 'Affectation à une variable constante.',
+  JS_MAX_CALL_STACK: "Taille maximale de la pile d'appels dépassée",
+  JS_INVALID_OR_UNEXPECTED_TOKEN: 'Jeton invalide ou inattendu',
+  JS_UNEXPECTED_END_OF_INPUT: "Fin d'entrée inattendue",
+  JS_INVALID_ARRAY_LENGTH: 'Longueur de tableau invalide',
+  JS_CANNOT_USE_IMPORT_OUTSIDE_MODULE:
+    "Impossible d'utiliser l'instruction import en dehors d'un module",
+  JS_CLASS_WITHOUT_NEW: "Le constructeur de classe {name} ne peut pas être invoqué sans 'new'",
+  JS_CANNOT_ACCESS_BEFORE_INIT: "Impossible d'accéder à '{name}' avant son initialisation",
+  JS_FETCH_FAILED: 'la requête fetch a échoué',
+  JS_UNEXPECTED_END_OF_JSON: "Fin inattendue de l'entrée JSON",
+  JS_JSON_EXPECTED_PROPERTY_NAME:
+    'Nom de propriété entre guillemets doubles attendu dans JSON à la position {position} (ligne {line}, colonne {column})',
+  JS_JSON_UNEXPECTED_NON_WHITESPACE:
+    "Caractère autre qu'un espace inattendu après le JSON à la position {position} (ligne {line}, colonne {column})",
+  JS_JSON_BAD_ESCAPE:
+    'Caractère d\'échappement incorrect dans JSON à la position {position} (ligne {line}, colonne {column})',
+  JS_JSON_UNEXPECTED_TOKEN: "Jeton inattendu '{token}', {input} n'est pas un JSON valide",
+  JS_JSON_UNEXPECTED_TOKEN_LEGACY:
+    'Jeton inattendu {token} dans JSON à la position {position}',
+  JS_JSON_NOT_VALID: "{input} n'est pas un JSON valide",
+  JS_UNEXPECTED_TOKEN: "Jeton inattendu '{token}'",
+  JS_REQUIRE_NOT_DEFINED_IN_ESM:
+    "require n'est pas défini dans la portée d'un module ES, vous pouvez utiliser import à la place",
+  JS_ASSERT_FALSY: "L'expression a été évaluée à une valeur falsy :",
+  JS_ASSERT_STRICT_EQUAL: 'Des valeurs strictement égales étaient attendues :',
+  JS_ASSERT_DEEP_EQUAL: 'Des valeurs strictement égales en profondeur étaient attendues :',
+  // --- modules ---
+  MODULE_NOT_FOUND: "Impossible de trouver le module '{module}'",
+  ERR_MODULE_NOT_FOUND: "Impossible de trouver le paquet ou module '{module}' importé depuis {parent}",
+  ERR_UNKNOWN_FILE_EXTENSION: 'Extension de fichier inconnue "{extension}" pour {path}',
+  ERR_UNSUPPORTED_DIR_IMPORT:
+    "L'importation du dossier '{directory}' n'est pas prise en charge lors de la résolution des modules ES importés depuis {parent}",
+  ERR_PACKAGE_PATH_NOT_EXPORTED:
+    'Le sous-chemin du paquet \'{subpath}\' n\'est pas défini par "exports" dans {packagePath}',
+  ERR_UNKNOWN_BUILTIN_MODULE: 'Module intégré inexistant : {specifier}',
+  ERR_UNKNOWN_MODULE_FORMAT: "Format de module inconnu : {format} pour l'URL {url}",
+  ERR_UNSUPPORTED_ESM_URL_SCHEME:
+    'Seules les URL dont le schéma fait partie de : {schemes} sont prises en charge par le chargeur ESM par défaut',
+  ERR_REQUIRE_ESM: "require() du module ES {module} depuis {parent} n'est pas pris en charge.",
+  ERR_REQUIRE_ASYNC_MODULE:
+    "require() ne peut pas être utilisé sur un graphe ESM contenant un await de premier niveau. Utilisez import() à la place.",
+  ERR_UNSUPPORTED_RESOLVE_REQUEST:
+    'Échec de résolution du spécificateur de module "{specifier}" depuis "{parent}" : URL relative invalide ou schéma de base non hiérarchique.',
+  ERR_NO_TYPESCRIPT: "Node.js n'est pas compilé avec la prise en charge de TypeScript",
+  ERR_UNSUPPORTED_NODE_MODULES_TYPE_STRIPPING:
+    'La suppression des types n\'est actuellement pas prise en charge pour les fichiers sous node_modules, pour "{path}"',
+  // --- validation ---
+  ERR_INVALID_ARG_TYPE: 'L\'argument "{name}" doit être de type {expected}. Reçu : {received}',
+  ERR_INVALID_ARG_VALUE: "L'argument '{name}' n'est pas valide. Reçu : {received}",
+  ERR_OUT_OF_RANGE: 'La valeur de "{name}" est hors limites. Elle doit être {range}. Reçu : {received}',
+  ERR_SOCKET_BAD_PORT: '{name} doit être >= 0 et < 65536. Reçu : {received}.',
+  ERR_MISSING_ARGS: "L'argument {names} doit être spécifié",
+  ERR_INVALID_RETURN_VALUE:
+    '{expected} était attendu comme valeur de retour de la fonction "{name}", mais {received} a été obtenu.',
+  ERR_INVALID_RETURN_PROPERTY_VALUE:
+    '{expected} était attendu comme retour pour "{property}" depuis le hook "{name}", mais {received} a été obtenu.',
+  ERR_ARG_NOT_ITERABLE: '{value} doit être itérable',
+  ERR_ASYNC_CALLBACK: '{name} doit être une fonction',
+  ERR_INVALID_THIS: 'La valeur de "this" doit être de type {type}',
+  ERR_CONSTRUCT_CALL_REQUIRED: 'Le constructeur de classe {name} ne peut pas être invoqué sans `new`',
+  ERR_INVALID_IP_ADDRESS: 'Adresse IP invalide : {input}',
+  ERR_UNKNOWN_ENCODING: 'Encodage inconnu : {encoding}',
+  ERR_ENCODING_NOT_SUPPORTED: 'L\'encodage "{encoding}" n\'est pas pris en charge',
+  ERR_ENCODING_INVALID_ENCODED_DATA:
+    "Les données encodées ne sont pas valides pour l'encodage {encoding}",
+  ERR_INVALID_URI: 'URI malformée',
+  ERR_INVALID_URL: 'URL invalide',
+  ERR_INVALID_URL_SCHEME: "L'URL doit être du schéma {scheme}",
+  ERR_INVALID_PROTOCOL: 'Protocole "{protocol}" non pris en charge. "{expected}" était attendu',
+  ERR_INCOMPATIBLE_OPTION_PAIR:
+    'L\'option "{option}" ne peut pas être utilisée en combinaison avec l\'option "{other}"',
+  ERR_BUFFER_TOO_LARGE: 'Impossible de créer un Buffer de plus de {limit} octets',
+  ERR_BUFFER_OUT_OF_BOUNDS: '"{name}" est en dehors des limites du tampon',
+  ERR_INVALID_BUFFER_SIZE: 'La taille du tampon doit être un multiple de {size}',
+  ERR_UNKNOWN_SIGNAL: 'Signal inconnu : {signal}',
+  ERR_METHOD_NOT_IMPLEMENTED: "La méthode {method} n'est pas implémentée",
+  ERR_FEATURE_UNAVAILABLE_ON_PLATFORM:
+    "La fonctionnalité {feature} n'est pas disponible sur la plateforme actuelle, utilisée pour exécuter Node.js",
+  ERR_INVALID_STATE: 'État invalide',
+  // --- http ---
+  ERR_HTTP_HEADERS_SENT: 'Impossible de modifier les en-têtes après leur envoi au client',
+  ERR_HTTP_INVALID_STATUS_CODE: 'Code de statut invalide : {code}',
+  ERR_HTTP_INVALID_HEADER_VALUE: 'Valeur invalide "{value}" pour l\'en-tête "{name}"',
+  ERR_INVALID_HTTP_TOKEN: '{name} doit être un jeton HTTP valide ["{token}"]',
+  ERR_INVALID_CHAR: 'Caractère invalide dans {name}',
+  ERR_HTTP_REQUEST_TIMEOUT: "Délai d'attente de la requête dépassé",
+  ERR_HTTP_CONTENT_LENGTH_MISMATCH:
+    "La longueur du corps de la réponse ({actual} octets) ne correspond pas à la longueur ({expected} octets) définie dans l'en-tête",
+  ERR_HTTP_SOCKET_ENCODING:
+    "Le changement d'encodage de la socket n'est pas autorisé par la section 3 de la RFC 7230.",
+  ERR_HTTP_TRAILER_INVALID: 'Les trailers ne sont pas valides avec cet encodage de transfert',
+  ERR_HTTP_BODY_NOT_ALLOWED:
+    "L'ajout de contenu n'est pas autorisé pour cette méthode de requête ou ce code de statut de réponse.",
+  ERR_HTTP2_HEADERS_SENT: 'La réponse a déjà été initiée.',
+  ERR_HTTP2_INVALID_SESSION: 'La session a été détruite',
+  ERR_HTTP2_INVALID_STREAM: 'Le flux a été détruit',
+  ERR_HTTP2_STREAM_ERROR: "Flux fermé avec le code d'erreur {code}",
+  ERR_HTTP2_SESSION_ERROR: "Session fermée avec le code d'erreur {code}",
+  ERR_HTTP2_GOAWAY_SESSION: "Impossible de créer de nouveaux flux après la réception d'un GOAWAY",
+  // --- streams ---
+  ERR_STREAM_WRITE_AFTER_END: 'écriture après la fin',
+  ERR_STREAM_PUSH_AFTER_EOF: 'stream.push() après EOF',
+  ERR_STREAM_UNSHIFT_AFTER_END_EVENT: "stream.unshift() après l'événement end",
+  ERR_STREAM_NULL_VALUES: "Impossible d'écrire des valeurs null dans le flux",
+  ERR_STREAM_DESTROYED: "Impossible d'appeler {method} après la destruction du flux",
+  ERR_STREAM_ALREADY_FINISHED: "Impossible d'appeler {method} après la fin du flux",
+  ERR_STREAM_PREMATURE_CLOSE: 'Fermeture prématurée',
+  ERR_STREAM_CANNOT_PIPE: "Impossible d'utiliser pipe, le flux n'est pas lisible",
+  ERR_STREAM_UNABLE_TO_PIPE: "Impossible d'utiliser pipe vers un flux fermé ou détruit",
+  ERR_MULTIPLE_CALLBACK: 'Le callback a été appelé plusieurs fois',
+  ERR_TRAILING_JUNK_AFTER_STREAM_END:
+    'Données parasites trouvées après la fin du flux compressé',
+  // --- network / sockets / tls ---
+  ERR_SOCKET_BAD_TYPE: 'Type de socket incorrect. Les types valides sont : udp4, udp6',
+  ERR_SOCKET_ALREADY_BOUND: 'La socket est déjà liée',
+  ERR_SOCKET_CLOSED: 'La socket est fermée',
+  ERR_SOCKET_CLOSED_BEFORE_CONNECTION:
+    "La socket a été fermée avant l'établissement de la connexion",
+  ERR_SOCKET_DGRAM_IS_CONNECTED: 'Déjà connectée',
+  ERR_SOCKET_DGRAM_NOT_CONNECTED: 'Non connectée',
+  ERR_SOCKET_DGRAM_NOT_RUNNING: "Pas en cours d'exécution",
+  ERR_SERVER_ALREADY_LISTEN:
+    "La méthode listen a été appelée plus d'une fois sans fermeture.",
+  ERR_SERVER_NOT_RUNNING: 'Le serveur ne fonctionne pas.',
+  ERR_TLS_CERT_ALTNAME_INVALID:
+    "Le nom d'hôte/IP ne correspond pas aux noms alternatifs du certificat : {reason}",
+  ERR_TLS_HANDSHAKE_TIMEOUT: "Délai d'attente de la poignée de main TLS dépassé",
+  ERR_TLS_SESSION_ATTACK: 'Attaque par renégociation de session TLS détectée',
+  ERR_TLS_CERT_ALTNAME_FORMAT: 'Chaîne de nom alternatif du sujet invalide',
+  // --- process / workers ---
+  ERR_CHILD_PROCESS_STDIO_MAXBUFFER: 'Longueur maximale de maxBuffer dépassée pour {stream}',
+  ERR_CHILD_PROCESS_IPC_REQUIRED:
+    "Les processus forkés doivent avoir un canal IPC, valeur 'ipc' manquante dans {options}",
+  ERR_IPC_CHANNEL_CLOSED: 'Canal fermé',
+  ERR_IPC_DISCONNECTED: 'Le canal IPC est déjà déconnecté',
+  ERR_IPC_ONE_PIPE: "Un processus enfant ne peut avoir qu'un seul tube IPC",
+  ERR_WORKER_NOT_RUNNING: "L'instance Worker n'est pas en cours d'exécution",
+  ERR_WORKER_OUT_OF_MEMORY: 'Worker arrêté car la limite de mémoire a été atteinte : {limit}',
+  ERR_WORKER_UNSERIALIZABLE_ERROR: "Échec de la sérialisation d'une exception non capturée",
+  ERR_WORKER_UNSUPPORTED_OPERATION: "{name} n'est pas pris en charge dans les workers",
+  ERR_SCRIPT_EXECUTION_INTERRUPTED: "L'exécution du script a été interrompue par `SIGINT`",
+  // --- crypto ---
+  ERR_CRYPTO_TIMING_SAFE_EQUAL_LENGTH:
+    "Les tampons d'entrée doivent avoir la même longueur en octets",
+  ERR_CRYPTO_HASH_FINALIZED: 'Digest a déjà été appelé',
+  ERR_CRYPTO_HASH_UPDATE_FAILED: 'Échec de la mise à jour du hash',
+  ERR_CRYPTO_INVALID_STATE: "État invalide pour l'opération {operation}",
+  ERR_CRYPTO_INVALID_DIGEST: 'Digest invalide : {algorithm}',
+  CRYPTO_DIGEST_METHOD_NOT_SUPPORTED: 'Méthode de digest non prise en charge',
+  ERR_CRYPTO_INVALID_JWK: 'Données JWK invalides',
+  ERR_CRYPTO_INVALID_KEY_OBJECT_TYPE: "Type d'objet clé invalide {actual}, {expected} attendu.",
+  ERR_CRYPTO_SIGN_KEY_REQUIRED: 'Aucune clé fournie pour signer',
+  ERR_CRYPTO_SCRYPT_NOT_SUPPORTED: 'Algorithme scrypt non pris en charge',
+  ERR_CRYPTO_PBKDF2_ERROR: 'Erreur PBKDF2',
+  ERR_CRYPTO_INVALID_MAC: 'MAC invalide : {algorithm}',
+  ERR_CRYPTO_MAC_FINALIZED: 'Le MAC a déjà été finalisé',
+  ERR_CRYPTO_MAC_UPDATE_FAILED: 'Échec de la mise à jour du MAC',
+  ERR_CRYPTO_ENGINE_UNKNOWN: 'Le moteur "{engine}" est introuvable',
+  ERR_NO_CRYPTO: "Node.js n'est pas compilé avec la prise en charge de la cryptographie OpenSSL",
+  // --- filesystem / other ---
+  ERR_FS_EISDIR: 'Le chemin est un dossier',
+  ERR_FS_FILE_TOO_LARGE: 'La taille du fichier ({size}) est supérieure à 2 Gio',
+  ERR_DIR_CLOSED: 'Le descripteur de dossier a été fermé',
+  ERR_DIR_CONCURRENT_OPERATION:
+    "Impossible d'effectuer un travail synchrone sur un descripteur de dossier avec des opérations asynchrones concurrentes",
+  ERR_INVALID_FILE_URL_HOST:
+    'L\'hôte de l\'URL de fichier doit être "localhost" ou vide sur {platform}',
+  ERR_UNHANDLED_ERROR: 'Erreur non gérée.',
+};
+
+export default fr;
