@@ -1,0 +1,35 @@
+name: Welcome
+
+on:
+  issues:
+    types:
+      - opened
+  pull_request_target:
+    types:
+      - opened
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greet first-time contributors
+        uses: actions/first-interaction@v3.1.0
+        with:
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_message: |
+            👋 Hey, thanks for opening your first issue in **node-error-i18n**!
+
+            Please include:
+            - the version of the package and Node.js you are using
+            - a minimal reproduction (error code/message or code snippet)
+            - the language you expected the message in
+
+            We'll take a look as soon as possible.
+          pr_message: |
+            🎉 Thanks for your first pull request to **node-error-i18n**!
+
+            Please make sure `npm test` and `npm run typecheck` pass locally, and describe what your change does. A maintainer will review it soon.

@@ -1,0 +1,74 @@
+name: All Contributors
+
+on:
+  issue_comment:
+    types:
+      - created
+
+permissions:
+  contents: read
+
+jobs:
+  add-contributor:
+    if: >
+      (github.event.comment.author_association == 'OWNER' ||
+       github.event.comment.author_association == 'MEMBER' ||
+       github.event.comment.author_association == 'COLLABORATOR') &&
+      contains(github.event.comment.body, '@all-contributors please add')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+
+      - name: Parse command
+        id: parse
+        uses: actions/github-script@v9.0.0
+        with:
+          script: |
+            const body = context.payload.comment.body || '';
+            const match = body.match(
+              /@all-contributors\s+please\s+add\s+@?([A-Za-z0-9-]+)(?:\s+for\s+([^\n]+))?/i
+            );
+            if (!match) {
+              core.setFailed('Could not parse the @all-contributors command. Use: @all-contributors please add @username for code, doc');
+              return;
+            }
+            const username = match[1];
+            const contributions = (match[2] || 'code')
+              .split(/[\s,]+/)
+              .map((part) => part.trim().toLowerCase())
+              .filter(Boolean)
+              .join(',');
+            core.setOutput('username', username);
+            core.setOutput('contributions', contributions);
+
+      - name: Add contributor
+        env:
+          USERNAME: ${{ steps.parse.outputs.username }}
+          CONTRIBUTIONS: ${{ steps.parse.outputs.contributions }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npx --yes @all-contributors/cli@7 add "$USERNAME" "$CONTRIBUTIONS"
+
+      - name: Commit and push
+        env:
+          USERNAME: ${{ steps.parse.outputs.username }}
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .all-contributorsrc README.md
+          git commit -m "docs: add @${USERNAME} as a contributor"
+          git push

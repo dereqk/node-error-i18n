@@ -1,0 +1,31 @@
+{
+  "projectName": "node-error-i18n",
+  "projectOwner": "dereqk",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "contributorsPerLine": 7,
+  "linkToUsage": true,
+  "commitConvention": "angular",
+  "commitType": "docs",
+  "skipCi": true,
+  "badgeTemplate": "[![All Contributors](https://img.shields.io/github/all-contributors/dereqk/node-error-i18n?color=ee8449&style=flat-square)](#contributors-)",
+  "contributors": [
+    {
+      "login": "dereqk",
+      "name": "dereck",
+      "avatar_url": "https://avatars.githubusercontent.com/u/218494831?v=4",
+      "profile": "https://github.com/dereqk",
+      "contributions": [
+        "code",
+        "doc",
+        "maintenance",
+        "test",
+        "infra"
+      ]
+    }
+  ]
+}

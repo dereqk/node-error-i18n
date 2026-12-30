@@ -5,6 +5,9 @@ Translate Node.js error messages into Spanish, French, Brazilian Portuguese, Rus
 [![npm version](https://img.shields.io/npm/v/node-error-i18n?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/node-error-i18n)
 [![license](https://img.shields.io/npm/l/node-error-i18n?style=flat-square&color=2ea44f)](https://github.com/dereqk/node-error-i18n/blob/main/LICENSE)
 [![node](https://img.shields.io/node/v/node-error-i18n?style=flat-square&logo=node.js&logoColor=white)](https://github.com/dereqk/node-error-i18n/blob/main/package.json)
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
+[![All Contributors](https://img.shields.io/github/all-contributors/dereqk/node-error-i18n?color=ee8449&style=flat-square)](#contributors-)
+<!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 ```js
 import fs from 'node:fs';
@@ -225,6 +228,34 @@ The source files and tests use TypeScript and run directly with Node 24+ (or 22.
 ## Contributing
 
 Bug reports and pull requests are welcome in the [GitHub repository](https://github.com/dereqk/node-error-i18n).
+
+## Contributors ✨
+
+Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/dereqk"><img src="https://avatars.githubusercontent.com/u/218494831?v=4&size=100" width="100px" height="100px" alt="dereck"/><br /><sub><b>dereck</b></sub></a><br /><a href="https://github.com/dereqk/node-error-i18n/commits?author=dereqk" title="Code">💻</a> <a href="https://github.com/dereqk/node-error-i18n/commits?author=dereqk" title="Documentation">📖</a> <a href="#maintenance-dereqk" title="Maintenance">🚧</a> <a href="https://github.com/dereqk/node-error-i18n/commits?author=dereqk" title="Tests">⚠️</a> <a href="#infra-dereqk" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a></td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td align="center" size="13px" colspan="7">
+        <img src="https://raw.githubusercontent.com/all-contributors/cli/1b8533af435da9854653492b1327a23a4dbd0a10/assets/logo-small.svg" alt="All Contributors logo: a purple laurel wreath around a star" />
+        <a href="https://all-contributors.js.org/docs/en/bot/usage">Add your contributions</a>
+      </td>
+    </tr>
+  </tfoot>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
 ## License
 
